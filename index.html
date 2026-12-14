@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI From the Gates Up: The Underpinnings of AI and Running It Locally, for Hardware People — Free audiobook + PDF</title>
+<meta name="description" content="Free audiobook + companion PDF: the underpinnings of AI and running it locally, for hardware people. 38 chapters, about 6 h 19 min of narration, 112-page companion guide, CC BY 4.0.">
+<link rel="canonical" href="https://poseidonrobotics2024.github.io/ai-from-the-gates-up/">
+<meta name="theme-color" content="#0b2e4f">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Poseidon Robotics">
+<meta property="og:title" content="AI From the Gates Up: The Underpinnings of AI and Running It Locally, for Hardware People">
+<meta property="og:description" content="Free audiobook + companion PDF for hardware people. CC BY 4.0.">
+<meta property="og:url" content="https://poseidonrobotics2024.github.io/ai-from-the-gates-up/">
+<meta property="og:image" content="https://poseidonrobotics2024.github.io/ai-from-the-gates-up/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cover of AI From the Gates Up: The Underpinnings of AI and Running It Locally, for Hardware People. Free audiobook and PDF.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI From the Gates Up: The Underpinnings of AI and Running It Locally, for Hardware People">
+<meta name="twitter:description" content="Free audiobook + companion PDF for hardware people. CC BY 4.0.">
+<meta name="twitter:image" content="https://poseidonrobotics2024.github.io/ai-from-the-gates-up/assets/og-image.png">
+<meta name="twitter:image:alt" content="Cover of AI From the Gates Up: The Underpinnings of AI and Running It Locally, for Hardware People. Free audiobook and PDF.">
+<link rel="icon" href="assets/cover.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Audiobook", "name": "AI From the Gates Up: The Underpinnings of AI and Running It Locally, for Hardware People", "inLanguage": "en", "author": {"@type": "Organization", "name": "Poseidon Robotics", "url": "https://poseidonrov.com"}, "readBy": {"@type": "Person", "name": "AI voice (Kokoro af_heart)"}, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "image": "https://poseidonrobotics2024.github.io/ai-from-the-gates-up/assets/og-image.png", "url": "https://poseidonrobotics2024.github.io/ai-from-the-gates-up/", "description": "Free audiobook + companion PDF: the underpinnings of AI and running it locally, for hardware people. 38 chapters, about 6 h 19 min of narration, 112-page companion guide, CC BY 4.0."}</script>
+<style>
+:root{--navy:#0b2e4f;--navy2:#08233d;--accent:#3db8db;--ink:#14212e;--muted:#4a5b6b;--bg:#f4f7fa;--card:#fff;--line:#d5dee7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:18px/1.6 "Source Sans 3","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.6rem 1rem;z-index:10}
+.skip:focus{left:0}
+a{color:#0a5f82}
+a:focus-visible,button:focus-visible,audio:focus-visible{outline:3px solid #ffb703;outline-offset:3px;border-radius:4px}
+header.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
+.hero img{width:100%;height:auto;border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.45);display:block}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;margin:0 0 .4rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:0 0 .4rem}
+.sub{font-size:clamp(1.15rem,2.6vw,1.5rem);color:#bee4f5;margin:0 0 1rem}
+.hero p.blurb{max-width:60ch;color:#e6f2f9;margin:0 0 1.4rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:.75rem 1.2rem;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--accent);min-height:44px}
+.btn.primary{background:var(--accent);color:#04202f}
+.btn.primary:hover{background:#6fd0ec}
+.btn.ghost{color:#fff;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+main{padding:36px 0 20px}
+section{margin:0 0 40px}
+h2{font-size:1.7rem;margin:0 0 .6rem;color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card h3{margin:.1rem 0 .4rem;font-size:1.15rem;color:var(--navy)}
+.card p,.card ul{margin:.3rem 0}
+.card ul{padding-left:1.2rem}
+ol.chapters{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.chead{display:flex;align-items:baseline;gap:12px}
+.chead h3{margin:0;font-size:1.1rem;flex:1;line-height:1.3}
+.num{background:var(--navy);color:#fff;border-radius:50%;min-width:2rem;height:2rem;display:inline-flex;align-items:center;justify-content:center;font-weight:700;flex:none;align-self:center}
+.len{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+audio{width:100%;margin:.6rem 0 .2rem;display:block}
+.dl{font-size:.95rem}
+.note{background:#e8f4fa;border-left:5px solid var(--accent);padding:14px 18px;border-radius:6px}
+footer{background:var(--navy);color:#dbe9f2;padding:28px 0;font-size:.95rem}
+footer a{color:#9fdcf2}
+footer p{margin:.3rem 0}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:24px;padding-top:28px;padding-bottom:32px}.hero img{max-width:260px}.chead{flex-wrap:wrap}}
+.part{margin:26px 0 10px;font-size:1.2rem;color:var(--navy);font-weight:700}
+.part:first-of-type{margin-top:6px}
+ol.chapters{margin-bottom:6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="hero">
+  <div class="wrap">
+    <img src="assets/cover.jpg" width="900" height="900" alt="Book cover: AI From the Gates Up, The Underpinnings of AI and Running It Locally, for Hardware People. Audiobook with AI-generated narration.">
+    <div>
+      <p class="eyebrow">Free audiobook + PDF</p>
+      <h1>AI From the Gates Up</h1>
+      <p class="sub">The Underpinnings of AI and Running It Locally, for Hardware People</p>
+      <p class="blurb">A hands-on course on how AI works, for people who already think in volts, clocks and buses. It starts where digital electronics starts, with the gates, and builds from a single artificial neuron to attention and the transformer, then down into the GPU and the power supply, and back up to a home system that can answer questions with the internet unplugged. About 6 h 19 min of narration in 38 chapters, plus a 112-page companion guide.</p>
+      <div class="btns">
+        <a class="btn primary" href="#chapters">Listen now</a>
+        <a class="btn ghost" href="book/AI-Gates-Up-Companion.pdf">Download the PDF (6.7 MB)</a>
+        <a class="btn ghost" href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-Complete.m4b">Full audiobook (M4B)</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <section aria-labelledby="about">
+      <h2 id="about">About the book</h2>
+      <div class="cards">
+        <div class="card"><h3>Who it is for</h3><p>Electronics and hardware engineers and technicians who know circuits, embedded systems, power and Linux basics, but not machine learning, and who want to understand AI from the gates up and run it on their own hardware.</p></div>
+        <div class="card"><h3>What is inside</h3><ul><li>The math, the artificial neuron, gradient descent and backpropagation</li><li>Tokenization, embeddings and the transformer</li><li>How large models are trained and turned into assistants</li><li>Inference, quantization, GPUs, power and a home AI rig</li><li>RAG, agents, prompt injection, evaluation, fine-tuning and running offline</li></ul></div>
+        <div class="card"><h3>Companion guide</h3><p>The 112-page PDF has a section for every chapter: a summary, key terms, diagrams, short tested Python programs, &ldquo;Try this&rdquo; bench exercises and links, plus a glossary, a hardware buying checklist and a reading list. It follows a 13-week hands-on plan.</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="chapters">
+      <h2 id="chapters">Listen: 38 chapters</h2>
+      <h3 class="part">Part 1: The Gates, and a Working Box</h3>
+      <ol class="chapters" start="1">
+      <li class="chapter" id="chapter-1">
+        <div class="chead"><span class="num" aria-hidden="true">1</span>
+          <h3>Welcome to the Bench</h3><span class="len"><span class="sr">Length </span>7:21</span></div>
+        <audio controls preload="none" src="chapters/01-welcome.mp3" aria-label="Chapter 1: Welcome to the Bench"></audio>
+        <a class="dl" href="chapters/01-welcome.mp3" download>Download MP3 <span class="sr">for chapter 1</span> (7.1 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-2">
+        <div class="chead"><span class="num" aria-hidden="true">2</span>
+          <h3>From Perceptrons to Transformers</h3><span class="len"><span class="sr">Length </span>8:55</span></div>
+        <audio controls preload="none" src="chapters/02-history.mp3" aria-label="Chapter 2: From Perceptrons to Transformers"></audio>
+        <a class="dl" href="chapters/02-history.mp3" download>Download MP3 <span class="sr">for chapter 2</span> (8.6 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-3">
+        <div class="chead"><span class="num" aria-hidden="true">3</span>
+          <h3>Standing Up Your First AI Box</h3><span class="len"><span class="sr">Length </span>8:55</span></div>
+        <audio controls preload="none" src="chapters/03-first-box.mp3" aria-label="Chapter 3: Standing Up Your First AI Box"></audio>
+        <a class="dl" href="chapters/03-first-box.mp3" download>Download MP3 <span class="sr">for chapter 3</span> (8.6 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-4">
+        <div class="chead"><span class="num" aria-hidden="true">4</span>
+          <h3>The Math by Intuition</h3><span class="len"><span class="sr">Length </span>9:19</span></div>
+        <audio controls preload="none" src="chapters/04-math.mp3" aria-label="Chapter 4: The Math by Intuition"></audio>
+        <a class="dl" href="chapters/04-math.mp3" download>Download MP3 <span class="sr">for chapter 4</span> (8.9 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-5">
+        <div class="chead"><span class="num" aria-hidden="true">5</span>
+          <h3>The Artificial Neuron</h3><span class="len"><span class="sr">Length </span>9:35</span></div>
+        <audio controls preload="none" src="chapters/05-neuron.mp3" aria-label="Chapter 5: The Artificial Neuron"></audio>
+        <a class="dl" href="chapters/05-neuron.mp3" download>Download MP3 <span class="sr">for chapter 5</span> (9.2 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-6">
+        <div class="chead"><span class="num" aria-hidden="true">6</span>
+          <h3>Loss and Gradient Descent</h3><span class="len"><span class="sr">Length </span>8:45</span></div>
+        <audio controls preload="none" src="chapters/06-gradient-descent.mp3" aria-label="Chapter 6: Loss and Gradient Descent"></audio>
+        <a class="dl" href="chapters/06-gradient-descent.mp3" download>Download MP3 <span class="sr">for chapter 6</span> (8.4 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-7">
+        <div class="chead"><span class="num" aria-hidden="true">7</span>
+          <h3>Backpropagation, and Building micrograd</h3><span class="len"><span class="sr">Length </span>10:49</span></div>
+        <audio controls preload="none" src="chapters/07-backprop.mp3" aria-label="Chapter 7: Backpropagation, and Building micrograd"></audio>
+        <a class="dl" href="chapters/07-backprop.mp3" download>Download MP3 <span class="sr">for chapter 7</span> (10.4 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-8">
+        <div class="chead"><span class="num" aria-hidden="true">8</span>
+          <h3>Training in Practice</h3><span class="len"><span class="sr">Length </span>9:37</span></div>
+        <audio controls preload="none" src="chapters/08-training.mp3" aria-label="Chapter 8: Training in Practice"></audio>
+        <a class="dl" href="chapters/08-training.mp3" download>Download MP3 <span class="sr">for chapter 8</span> (9.2 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 2: Text Becomes Numbers</h3>
+      <ol class="chapters" start="9">
+      <li class="chapter" id="chapter-9">
+        <div class="chead"><span class="num" aria-hidden="true">9</span>
+          <h3>Tokenization</h3><span class="len"><span class="sr">Length </span>10:17</span></div>
+        <audio controls preload="none" src="chapters/09-tokenization.mp3" aria-label="Chapter 9: Tokenization"></audio>
+        <a class="dl" href="chapters/09-tokenization.mp3" download>Download MP3 <span class="sr">for chapter 9</span> (9.9 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-10">
+        <div class="chead"><span class="num" aria-hidden="true">10</span>
+          <h3>Embeddings: Meaning as Geometry</h3><span class="len"><span class="sr">Length </span>9:14</span></div>
+        <audio controls preload="none" src="chapters/10-embeddings.mp3" aria-label="Chapter 10: Embeddings: Meaning as Geometry"></audio>
+        <a class="dl" href="chapters/10-embeddings.mp3" download>Download MP3 <span class="sr">for chapter 10</span> (8.9 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-11">
+        <div class="chead"><span class="num" aria-hidden="true">11</span>
+          <h3>Your First Language Model: Bigrams and makemore</h3><span class="len"><span class="sr">Length </span>9:28</span></div>
+        <audio controls preload="none" src="chapters/11-bigrams.mp3" aria-label="Chapter 11: Your First Language Model: Bigrams and makemore"></audio>
+        <a class="dl" href="chapters/11-bigrams.mp3" download>Download MP3 <span class="sr">for chapter 11</span> (9.1 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-12">
+        <div class="chead"><span class="num" aria-hidden="true">12</span>
+          <h3>A Chat Page on Your Own Network</h3><span class="len"><span class="sr">Length </span>8:58</span></div>
+        <audio controls preload="none" src="chapters/12-chat-page.mp3" aria-label="Chapter 12: A Chat Page on Your Own Network"></audio>
+        <a class="dl" href="chapters/12-chat-page.mp3" download>Download MP3 <span class="sr">for chapter 12</span> (8.6 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 3: Inside the Transformer</h3>
+      <ol class="chapters" start="13">
+      <li class="chapter" id="chapter-13">
+        <div class="chead"><span class="num" aria-hidden="true">13</span>
+          <h3>Attention: Queries, Keys and Values</h3><span class="len"><span class="sr">Length </span>9:13</span></div>
+        <audio controls preload="none" src="chapters/13-attention.mp3" aria-label="Chapter 13: Attention: Queries, Keys and Values"></audio>
+        <a class="dl" href="chapters/13-attention.mp3" download>Download MP3 <span class="sr">for chapter 13</span> (8.8 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-14">
+        <div class="chead"><span class="num" aria-hidden="true">14</span>
+          <h3>Many Heads, a Mask, and a Sense of Position</h3><span class="len"><span class="sr">Length </span>9:22</span></div>
+        <audio controls preload="none" src="chapters/14-heads-mask-position.mp3" aria-label="Chapter 14: Many Heads, a Mask, and a Sense of Position"></audio>
+        <a class="dl" href="chapters/14-heads-mask-position.mp3" download>Download MP3 <span class="sr">for chapter 14</span> (9.0 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-15">
+        <div class="chead"><span class="num" aria-hidden="true">15</span>
+          <h3>The Transformer Block and the Residual Stream</h3><span class="len"><span class="sr">Length </span>9:56</span></div>
+        <audio controls preload="none" src="chapters/15-block.mp3" aria-label="Chapter 15: The Transformer Block and the Residual Stream"></audio>
+        <a class="dl" href="chapters/15-block.mp3" download>Download MP3 <span class="sr">for chapter 15</span> (9.5 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-16">
+        <div class="chead"><span class="num" aria-hidden="true">16</span>
+          <h3>From Logits to Text</h3><span class="len"><span class="sr">Length </span>9:09</span></div>
+        <audio controls preload="none" src="chapters/16-logits-to-text.mp3" aria-label="Chapter 16: From Logits to Text"></audio>
+        <a class="dl" href="chapters/16-logits-to-text.mp3" download>Download MP3 <span class="sr">for chapter 16</span> (8.8 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-17">
+        <div class="chead"><span class="num" aria-hidden="true">17</span>
+          <h3>Building a GPT From Scratch</h3><span class="len"><span class="sr">Length </span>9:36</span></div>
+        <audio controls preload="none" src="chapters/17-build-gpt.mp3" aria-label="Chapter 17: Building a GPT From Scratch"></audio>
+        <a class="dl" href="chapters/17-build-gpt.mp3" download>Download MP3 <span class="sr">for chapter 17</span> (9.2 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 4: How the Big Ones Are Made</h3>
+      <ol class="chapters" start="18">
+      <li class="chapter" id="chapter-18">
+        <div class="chead"><span class="num" aria-hidden="true">18</span>
+          <h3>Pretraining at Scale</h3><span class="len"><span class="sr">Length </span>9:56</span></div>
+        <audio controls preload="none" src="chapters/18-pretraining.mp3" aria-label="Chapter 18: Pretraining at Scale"></audio>
+        <a class="dl" href="chapters/18-pretraining.mp3" download>Download MP3 <span class="sr">for chapter 18</span> (9.5 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-19">
+        <div class="chead"><span class="num" aria-hidden="true">19</span>
+          <h3>From Base Model to Assistant</h3><span class="len"><span class="sr">Length </span>10:06</span></div>
+        <audio controls preload="none" src="chapters/19-assistant.mp3" aria-label="Chapter 19: From Base Model to Assistant"></audio>
+        <a class="dl" href="chapters/19-assistant.mp3" download>Download MP3 <span class="sr">for chapter 19</span> (9.7 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-20">
+        <div class="chead"><span class="num" aria-hidden="true">20</span>
+          <h3>Variations on the Theme</h3><span class="len"><span class="sr">Length </span>9:34</span></div>
+        <audio controls preload="none" src="chapters/20-variations.mp3" aria-label="Chapter 20: Variations on the Theme"></audio>
+        <a class="dl" href="chapters/20-variations.mp3" download>Download MP3 <span class="sr">for chapter 20</span> (9.2 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 5: The Inference Engine</h3>
+      <ol class="chapters" start="21">
+      <li class="chapter" id="chapter-21">
+        <div class="chead"><span class="num" aria-hidden="true">21</span>
+          <h3>Prefill, Decode and the KV Cache</h3><span class="len"><span class="sr">Length </span>9:43</span></div>
+        <audio controls preload="none" src="chapters/21-prefill-decode-kv.mp3" aria-label="Chapter 21: Prefill, Decode and the KV Cache"></audio>
+        <a class="dl" href="chapters/21-prefill-decode-kv.mp3" download>Download MP3 <span class="sr">for chapter 21</span> (9.3 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-22">
+        <div class="chead"><span class="num" aria-hidden="true">22</span>
+          <h3>The Bandwidth-Bound Machine</h3><span class="len"><span class="sr">Length </span>9:28</span></div>
+        <audio controls preload="none" src="chapters/22-bandwidth.mp3" aria-label="Chapter 22: The Bandwidth-Bound Machine"></audio>
+        <a class="dl" href="chapters/22-bandwidth.mp3" download>Download MP3 <span class="sr">for chapter 22</span> (9.1 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-23">
+        <div class="chead"><span class="num" aria-hidden="true">23</span>
+          <h3>Quantization and GGUF</h3><span class="len"><span class="sr">Length </span>10:54</span></div>
+        <audio controls preload="none" src="chapters/23-quantization.mp3" aria-label="Chapter 23: Quantization and GGUF"></audio>
+        <a class="dl" href="chapters/23-quantization.mp3" download>Download MP3 <span class="sr">for chapter 23</span> (10.5 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-24">
+        <div class="chead"><span class="num" aria-hidden="true">24</span>
+          <h3>llama.cpp: Build, Benchmark, Serve</h3><span class="len"><span class="sr">Length </span>9:14</span></div>
+        <audio controls preload="none" src="chapters/24-llama-cpp.mp3" aria-label="Chapter 24: llama.cpp: Build, Benchmark, Serve"></audio>
+        <a class="dl" href="chapters/24-llama-cpp.mp3" download>Download MP3 <span class="sr">for chapter 24</span> (8.9 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 6: GPU and System Architecture</h3>
+      <ol class="chapters" start="25">
+      <li class="chapter" id="chapter-25">
+        <div class="chead"><span class="num" aria-hidden="true">25</span>
+          <h3>Inside a GPU</h3><span class="len"><span class="sr">Length </span>12:08</span></div>
+        <audio controls preload="none" src="chapters/25-inside-gpu.mp3" aria-label="Chapter 25: Inside a GPU"></audio>
+        <a class="dl" href="chapters/25-inside-gpu.mp3" download>Download MP3 <span class="sr">for chapter 25</span> (11.7 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-26">
+        <div class="chead"><span class="num" aria-hidden="true">26</span>
+          <h3>VRAM, PCIe, NVLink and Multi-GPU</h3><span class="len"><span class="sr">Length </span>11:39</span></div>
+        <audio controls preload="none" src="chapters/26-vram-multigpu.mp3" aria-label="Chapter 26: VRAM, PCIe, NVLink and Multi-GPU"></audio>
+        <a class="dl" href="chapters/26-vram-multigpu.mp3" download>Download MP3 <span class="sr">for chapter 26</span> (11.2 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-27">
+        <div class="chead"><span class="num" aria-hidden="true">27</span>
+          <h3>Power and Thermals on Real Circuits</h3><span class="len"><span class="sr">Length </span>10:38</span></div>
+        <audio controls preload="none" src="chapters/27-power-thermals.mp3" aria-label="Chapter 27: Power and Thermals on Real Circuits"></audio>
+        <a class="dl" href="chapters/27-power-thermals.mp3" download>Download MP3 <span class="sr">for chapter 27</span> (10.2 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-28">
+        <div class="chead"><span class="num" aria-hidden="true">28</span>
+          <h3>First Time on a Real GPU</h3><span class="len"><span class="sr">Length </span>9:09</span></div>
+        <audio controls preload="none" src="chapters/28-real-gpu.mp3" aria-label="Chapter 28: First Time on a Real GPU"></audio>
+        <a class="dl" href="chapters/28-real-gpu.mp3" download>Download MP3 <span class="sr">for chapter 28</span> (8.8 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-29">
+        <div class="chead"><span class="num" aria-hidden="true">29</span>
+          <h3>Choosing and Building a Home AI Rig</h3><span class="len"><span class="sr">Length </span>12:01</span></div>
+        <audio controls preload="none" src="chapters/29-home-rig.mp3" aria-label="Chapter 29: Choosing and Building a Home AI Rig"></audio>
+        <a class="dl" href="chapters/29-home-rig.mp3" download>Download MP3 <span class="sr">for chapter 29</span> (11.5 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 7: Making Models Useful, and Knowing Their Limits</h3>
+      <ol class="chapters" start="30">
+      <li class="chapter" id="chapter-30">
+        <div class="chead"><span class="num" aria-hidden="true">30</span>
+          <h3>Retrieval-Augmented Generation</h3><span class="len"><span class="sr">Length </span>12:04</span></div>
+        <audio controls preload="none" src="chapters/30-rag.mp3" aria-label="Chapter 30: Retrieval-Augmented Generation"></audio>
+        <a class="dl" href="chapters/30-rag.mp3" download>Download MP3 <span class="sr">for chapter 30</span> (11.6 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-31">
+        <div class="chead"><span class="num" aria-hidden="true">31</span>
+          <h3>Tool Calling and Agents</h3><span class="len"><span class="sr">Length </span>9:18</span></div>
+        <audio controls preload="none" src="chapters/31-agents.mp3" aria-label="Chapter 31: Tool Calling and Agents"></audio>
+        <a class="dl" href="chapters/31-agents.mp3" download>Download MP3 <span class="sr">for chapter 31</span> (8.9 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-32">
+        <div class="chead"><span class="num" aria-hidden="true">32</span>
+          <h3>Prompt Injection and Agent Safety</h3><span class="len"><span class="sr">Length </span>9:49</span></div>
+        <audio controls preload="none" src="chapters/32-injection.mp3" aria-label="Chapter 32: Prompt Injection and Agent Safety"></audio>
+        <a class="dl" href="chapters/32-injection.mp3" download>Download MP3 <span class="sr">for chapter 32</span> (9.4 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-33">
+        <div class="chead"><span class="num" aria-hidden="true">33</span>
+          <h3>Evaluation, Hallucination and Safe Model Files</h3><span class="len"><span class="sr">Length </span>11:16</span></div>
+        <audio controls preload="none" src="chapters/33-evaluation.mp3" aria-label="Chapter 33: Evaluation, Hallucination and Safe Model Files"></audio>
+        <a class="dl" href="chapters/33-evaluation.mp3" download>Download MP3 <span class="sr">for chapter 33</span> (10.8 MB)</a>
+      </li>
+      </ol>
+      <h3 class="part">Part 8: Your Own Box, Your Own Model, Off the Grid</h3>
+      <ol class="chapters" start="34">
+      <li class="chapter" id="chapter-34">
+        <div class="chead"><span class="num" aria-hidden="true">34</span>
+          <h3>Running an AI Server Like a Sysadmin</h3><span class="len"><span class="sr">Length </span>10:10</span></div>
+        <audio controls preload="none" src="chapters/34-sysadmin.mp3" aria-label="Chapter 34: Running an AI Server Like a Sysadmin"></audio>
+        <a class="dl" href="chapters/34-sysadmin.mp3" download>Download MP3 <span class="sr">for chapter 34</span> (9.8 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-35">
+        <div class="chead"><span class="num" aria-hidden="true">35</span>
+          <h3>Fine-Tuning With LoRA and QLoRA</h3><span class="len"><span class="sr">Length </span>11:59</span></div>
+        <audio controls preload="none" src="chapters/35-lora.mp3" aria-label="Chapter 35: Fine-Tuning With LoRA and QLoRA"></audio>
+        <a class="dl" href="chapters/35-lora.mp3" download>Download MP3 <span class="sr">for chapter 35</span> (11.5 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-36">
+        <div class="chead"><span class="num" aria-hidden="true">36</span>
+          <h3>Small Models and Edge Devices</h3><span class="len"><span class="sr">Length </span>10:17</span></div>
+        <audio controls preload="none" src="chapters/36-edge.mp3" aria-label="Chapter 36: Small Models and Edge Devices"></audio>
+        <a class="dl" href="chapters/36-edge.mp3" download>Download MP3 <span class="sr">for chapter 36</span> (9.9 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-37">
+        <div class="chead"><span class="num" aria-hidden="true">37</span>
+          <h3>The Offline Encyclopedia and the Air-Gap Drill</h3><span class="len"><span class="sr">Length </span>10:49</span></div>
+        <audio controls preload="none" src="chapters/37-air-gap.mp3" aria-label="Chapter 37: The Offline Encyclopedia and the Air-Gap Drill"></audio>
+        <a class="dl" href="chapters/37-air-gap.mp3" download>Download MP3 <span class="sr">for chapter 37</span> (10.4 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-38">
+        <div class="chead"><span class="num" aria-hidden="true">38</span>
+          <h3>Capstone: A Tiny Transformer, and Where to Go Next</h3><span class="len"><span class="sr">Length </span>10:36</span></div>
+        <audio controls preload="none" src="chapters/38-capstone.mp3" aria-label="Chapter 38: Capstone: A Tiny Transformer, and Where to Go Next"></audio>
+        <a class="dl" href="chapters/38-capstone.mp3" download>Download MP3 <span class="sr">for chapter 38</span> (10.2 MB)</a>
+      </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="downloads">
+      <h2 id="downloads">Downloads</h2>
+      <div class="cards">
+        <div class="card"><h3>Companion guide (PDF)</h3><p>112 pages with summaries, key terms, diagrams, tested code, exercises and linked references.</p><p><a class="btn primary" href="book/AI-Gates-Up-Companion.pdf">Download PDF (6.7 MB)</a></p></div>
+        <div class="card"><h3>Full audiobook</h3><p>One M4B file with 38 chapter markers, for audiobook apps.</p><p><a class="btn primary" href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-Complete.m4b">Download M4B (202 MB)</a></p></div>
+        <div class="card"><h3>Listening files</h3><p>Eleven longer MP3 files, 21 to 47 minutes each, with chapter markers.</p><ul>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-01-First-Box.mp3">01. Part 1A: Welcome, history, your first AI box, and the math (chapters 1 to 4)</a> (34:34, 14.5 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-02-Learning-Machines.mp3">02. Part 1B: The neuron, gradient descent, backprop, and training (chapters 5 to 8)</a> (38:51, 16.3 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-03-Text-to-Numbers.mp3">03. Part 2: Tokens, embeddings, bigrams, and a chat page (chapters 9 to 12)</a> (38:01, 16.0 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-04-Inside-the-Transformer.mp3">04. Part 3: Attention, the block, sampling, and building a GPT (chapters 13 to 17)</a> (47:21, 19.9 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-05-Big-Models.mp3">05. Part 4: Pretraining, post-training, and variations (chapters 18 to 20)</a> (29:39, 12.5 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-06-Inference-Engine.mp3">06. Part 5: Prefill and decode, bandwidth, quantization, llama.cpp (chapters 21 to 24)</a> (39:24, 16.5 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-07-Inside-the-GPU.mp3">07. Part 6A: Inside a GPU, VRAM and multi-GPU, power and thermals (chapters 25 to 27)</a> (34:28, 14.5 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-08-Home-Rig.mp3">08. Part 6B: Renting a GPU, and building a home AI rig (chapters 28 to 29)</a> (21:12, 8.9 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-09-Making-It-Useful.mp3">09. Part 7: RAG, agents, prompt injection, and evaluation (chapters 30 to 33)</a> (42:30, 17.9 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-10-Own-Box.mp3">10. Part 8A: Running a server, and fine-tuning with LoRA (chapters 34 to 35)</a> (22:11, 9.3 MB)</li>
+<li><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-11-Off-the-Grid.mp3">11. Part 8B: Edge devices, the air-gap drill, and the capstone (chapters 36 to 38)</a> (31:45, 13.3 MB)</li>
+</ul></div>
+        <div class="card"><h3>All chapters</h3><p>Every chapter MP3 in one zip.</p><p><a class="btn primary" href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up_chapters_mp3.zip">Download ZIP (364 MB)</a></p><p><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/tag/v1.0">All files on GitHub</a></p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="ai">
+      <h2 id="ai">About the AI narration</h2>
+      <p class="note">The narration uses an AI-generated voice: <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a>, an open-source text-to-speech model (Apache-2.0 license), voice &ldquo;af_heart&rdquo;. The text was drafted with the help of AI assistants and reviewed by people.</p>
+    </section>
+
+    <section aria-labelledby="license">
+      <h2 id="license">License and credit</h2>
+      <p>© Poseidon Robotics 2026. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. You may share and adapt it, including commercially, with credit to Poseidon Robotics, a link to the license, and a note of any changes. Product names are trademarks of their owners; no endorsement is implied.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>Poseidon Robotics — <a href="https://poseidonrov.com">poseidonrov.com</a></strong></p>
+    <p><a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up">Source on GitHub</a> · <a href="https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/blob/main/LICENSE">License text</a></p>
+  </div>
+</footer>
+<script>
+// Play the next chapter automatically when one finishes (optional enhancement).
+(function(){var a=[].slice.call(document.querySelectorAll('.chapter audio'));
+a.forEach(function(el,i){el.addEventListener('play',function(){a.forEach(function(o){if(o!==el)o.pause();});});
+el.addEventListener('ended',function(){if(a[i+1]){a[i+1].play();}});});})();
+</script>
+</body>
+</html>
