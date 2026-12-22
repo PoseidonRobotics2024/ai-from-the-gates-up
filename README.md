@@ -4,7 +4,7 @@
 
 [![Cover: AI From the Gates Up](assets/cover.jpg)](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/)
 
-**[Listen and download on the book's web page](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/)** · [PDF (6.7 MB, 112 pages)](book/AI-Gates-Up-Companion.pdf) · [Release v1.0 (full M4B, MP3 listening files, chapter zip)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/tag/v1.0)
+**[Listen and download on the book's web page](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/)** · [PDF (7.0 MB, 119 pages)](book/AI-Gates-Up-Companion.pdf) · [Release v1.1 (full M4B, MP3 listening files, chapter zip)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/tag/v1.1)
 
 ## What it is
 
@@ -20,7 +20,7 @@ Electronics and hardware engineers and technicians who know circuits, op amps, l
 
 ## Listen and download
 
-Total narration: about 6 h 19 min (38 chapters).
+Total narration: about 6 h 46 min (38 chapters plus 2 bonus chapters).
 
 ### Part 1: The Gates, and a Working Box
 
@@ -100,24 +100,32 @@ Total narration: about 6 h 19 min (38 chapters).
 | 37 | The Offline Encyclopedia and the Air-Gap Drill | 10:49 | [Listen](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/#chapter-37) · [MP3](chapters/37-air-gap.mp3) |
 | 38 | Capstone: A Tiny Transformer, and Where to Go Next | 10:36 | [Listen](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/#chapter-38) · [MP3](chapters/38-capstone.mp3) |
 
+### Bonus: Chapters 39 and 40
+
+| # | Chapter | Length | Links |
+|---|---|---|---|
+| 39 | Abliteration: Guardrails and Why People Remove Them (bonus) | 13:02 | [Listen](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/#chapter-39) · [MP3](chapters/39-abliteration.mp3) |
+| 40 | Recursive Self-Improvement: Launch Point for AGI? (bonus) | 13:13 | [Listen](https://poseidonrobotics2024.github.io/ai-from-the-gates-up/#chapter-40) · [MP3](chapters/40-self-improvement.mp3) |
+
 Other formats:
 
-- **[Companion guide PDF, 112 pages](book/AI-Gates-Up-Companion.pdf)** with summaries, key terms, diagrams, tested code, exercises and hyperlinked references
-- **[Full audiobook (M4B, with 38 chapter markers)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-Complete.m4b)** for audiobook apps
-- **Listening files (11 MP3s, with chapter markers):**
-  - [01. Part 1A: Welcome, history, your first AI box, and the math (chapters 1 to 4)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-01-First-Box.mp3) (34:34, 14.5 MB)
-  - [02. Part 1B: The neuron, gradient descent, backprop, and training (chapters 5 to 8)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-02-Learning-Machines.mp3) (38:51, 16.3 MB)
-  - [03. Part 2: Tokens, embeddings, bigrams, and a chat page (chapters 9 to 12)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-03-Text-to-Numbers.mp3) (38:01, 16.0 MB)
-  - [04. Part 3: Attention, the block, sampling, and building a GPT (chapters 13 to 17)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-04-Inside-the-Transformer.mp3) (47:21, 19.9 MB)
-  - [05. Part 4: Pretraining, post-training, and variations (chapters 18 to 20)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-05-Big-Models.mp3) (29:39, 12.5 MB)
-  - [06. Part 5: Prefill and decode, bandwidth, quantization, llama.cpp (chapters 21 to 24)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-06-Inference-Engine.mp3) (39:24, 16.5 MB)
-  - [07. Part 6A: Inside a GPU, VRAM and multi-GPU, power and thermals (chapters 25 to 27)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-07-Inside-the-GPU.mp3) (34:28, 14.5 MB)
-  - [08. Part 6B: Renting a GPU, and building a home AI rig (chapters 28 to 29)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-08-Home-Rig.mp3) (21:12, 8.9 MB)
-  - [09. Part 7: RAG, agents, prompt injection, and evaluation (chapters 30 to 33)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-09-Making-It-Useful.mp3) (42:30, 17.9 MB)
-  - [10. Part 8A: Running a server, and fine-tuning with LoRA (chapters 34 to 35)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-10-Own-Box.mp3) (22:11, 9.3 MB)
-  - [11. Part 8B: Edge devices, the air-gap drill, and the capstone (chapters 36 to 38)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up-11-Off-the-Grid.mp3) (31:45, 13.3 MB)
-- **[All 38 chapters as a zip](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.0/AI-Gates-Up_chapters_mp3.zip)**
-- All files are also on the [Release v1.0 page](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/tag/v1.0)
+- **[Companion guide PDF, 119 pages](book/AI-Gates-Up-Companion.pdf)** with summaries, key terms, diagrams, tested code, exercises and hyperlinked references
+- **[Full audiobook (M4B, with 40 chapter markers, including bonus chapters 39 and 40)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-Complete.m4b)** for audiobook apps
+- **Listening files (12 MP3s, with chapter markers):**
+  - [01. Part 1A: Welcome, history, your first AI box, and the math (chapters 1 to 4)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-01-First-Box.mp3) (34:34, 14.5 MB)
+  - [02. Part 1B: The neuron, gradient descent, backprop, and training (chapters 5 to 8)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-02-Learning-Machines.mp3) (38:51, 16.3 MB)
+  - [03. Part 2: Tokens, embeddings, bigrams, and a chat page (chapters 9 to 12)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-03-Text-to-Numbers.mp3) (38:01, 16.0 MB)
+  - [04. Part 3: Attention, the block, sampling, and building a GPT (chapters 13 to 17)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-04-Inside-the-Transformer.mp3) (47:21, 19.9 MB)
+  - [05. Part 4: Pretraining, post-training, and variations (chapters 18 to 20)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-05-Big-Models.mp3) (29:39, 12.5 MB)
+  - [06. Part 5: Prefill and decode, bandwidth, quantization, llama.cpp (chapters 21 to 24)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-06-Inference-Engine.mp3) (39:24, 16.5 MB)
+  - [07. Part 6A: Inside a GPU, VRAM and multi-GPU, power and thermals (chapters 25 to 27)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-07-Inside-the-GPU.mp3) (34:28, 14.5 MB)
+  - [08. Part 6B: Renting a GPU, and building a home AI rig (chapters 28 to 29)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-08-Home-Rig.mp3) (21:12, 8.9 MB)
+  - [09. Part 7: RAG, agents, prompt injection, and evaluation (chapters 30 to 33)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-09-Making-It-Useful.mp3) (42:30, 17.9 MB)
+  - [10. Part 8A: Running a server, and fine-tuning with LoRA (chapters 34 to 35)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-10-Own-Box.mp3) (22:11, 9.3 MB)
+  - [11. Part 8B: Edge devices, the air-gap drill, and the capstone (chapters 36 to 38)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-11-Off-the-Grid.mp3) (31:45, 13.3 MB)
+  - [12. Bonus: Abliteration, and Recursive Self-Improvement (chapters 39 to 40)](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up-12-Bonus.mp3) (26:16, 11.0 MB)
+- **[All 40 chapters as a zip](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/download/v1.1/AI-Gates-Up_chapters_mp3.zip)**
+- All files are also on the [Release v1.1 page](https://github.com/PoseidonRobotics2024/ai-from-the-gates-up/releases/tag/v1.1)
 
 ## About the AI narration
 
